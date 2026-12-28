@@ -1,0 +1,4 @@
+{ "name": "hishab-khata", "private": true, "type": "module",
+  "scripts": { "test": "node test/api.test.mjs" },
+  "dependencies": { "@netlify/database": "^1", "@netlify/functions": "^5" },
+  "devDependencies": { "@netlify/database-dev": "*", "pg": "^8" } }
